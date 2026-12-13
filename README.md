@@ -35,7 +35,4 @@ Rubbie Mini Mart Management System is an Excel-based business management project
 - GitHub
 
 ## Project Purpose
-This project demonstrates practical spreadsheet development and business data management skills through a simulated mini mart environment.
-
-## Author
-Rubbie Mini Mart Excel Project
+This project demonstrates practical spreadsheet development and business data management skills through a simulated mini mart environment
